@@ -1,0 +1,18 @@
+BAZA SERWISOWA POJAZDÓW – NOWA WERSJA
+Wygląd: nowoczesny granatowo-niebieski, jasny motyw.
+
+W PACZCE:
+- index.html – aplikacja
+- manifest.webmanifest – ustawienia instalacji PWA
+- sw.js – obsługa trybu offline
+- icon-192.png i icon-512.png – ikony
+
+WAŻNE:
+1. Przed przejściem ze starej wersji wyeksportuj kopię danych przyciskiem „Eksport kopii”.
+2. Ta wersja zachowuje dotychczasową strukturę danych i klucz lokalnej bazy.
+3. Dane zapisane w przeglądarce pod innym adresem (origin) nie przenoszą się automatycznie.
+   Po uruchomieniu nowej wersji użyj „Import kopii”.
+4. Instalacja jako aplikacja PWA wymaga udostępnienia plików przez HTTPS.
+   Po otwarciu strony w Chrome wybierz menu ⋮, a następnie „Zainstaluj aplikację”
+   lub „Dodaj do ekranu głównego”.
+5. Synchronizacja Supabase wymaga ponownego sprawdzenia konfiguracji i logowania.
