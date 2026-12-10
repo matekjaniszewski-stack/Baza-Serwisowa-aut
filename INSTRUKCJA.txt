@@ -16,3 +16,7 @@ WAŻNE:
    Po otwarciu strony w Chrome wybierz menu ⋮, a następnie „Zainstaluj aplikację”
    lub „Dodaj do ekranu głównego”.
 5. Synchronizacja Supabase wymaga ponownego sprawdzenia konfiguracji i logowania.
+
+
+NOWOŚĆ – WYSZUKIWANIE I ZAKUP CZĘŚCI
+W katalogu części pojawiły się przyciski Allegro oraz Sklepy / Google. Wyszukiwanie korzysta z producenta, numeru katalogowego i nazwy części. W formularzu dodawania lub edycji części można też wpisać cenę, dostawcę i bezpośredni link do konkretnej oferty. Zapisany link pojawi się jako „Otwórz zapisaną ofertę”.
